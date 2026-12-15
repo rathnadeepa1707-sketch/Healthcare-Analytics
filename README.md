@@ -1,4 +1,4 @@
-# <p align="center">Healthcare Data Analytics</p>
+
 # <p align="center">🏥 Healthcare Data Management & Analysis</p>
 
 ## Business Problem
